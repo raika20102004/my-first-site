@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ассоциация производителей органической продукции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="top-header">
+
+        <!-- ЛОГО -->
+        <div class="logo">
+            <!-- Положи фото в папку assets -->
+            <img src="C:\soz-site\photo.jpg.jpg" alt="Логотип">
+
+            <div>
+                <h2 id="title">Ассоциация производителей органической продукции</h2>
+                <p id="slogan">
+                    Органика Кыргызстана — чистая продукция для здорового будущего
+                </p>
+            </div>
+        </div>
+
+        <!-- ЯЗЫКИ -->
+        <div class="languages">
+            <button onclick="setLanguage('kg')">KG</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+
+            <a href="register.html" class="register-btn">Регистрация</a>
+        </div>
+
+    </div>
+
+    <!-- МЕНЮ -->
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+<li><a href="about.html">О нас</a></li>
+<li><a href="producers.html">Производители</a></li>
+<li><a href="products.html">Продукция</a></li>
+<li><a href="certification.html">Сертификация</a></li>
+<li><a href="education.html">Обучение</a></li>
+<li><a href="knowledge.html">База знаний</a></li>
+<li><a href="partners.html">Партнеры</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+
+        </ul>
+    </nav>
+
+</header>
+
+<main class="education-page">
+
+    <h2 class="page-title">Обучающие программы</h2>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <h3>Курсы по обработке овощей и фруктов</h3>
+            <p>Современные методы первичной обработки и хранения продукции.</p>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                    allowfullscreen></iframe>
+        </div>
+
+        <div class="course-card">
+            <h3>Курсы по переработке овощей и фруктов</h3>
+            <p>Технологии переработки, консервирования и упаковки.</p>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                    allowfullscreen></iframe>
+        </div>
+
+        <div class="course-card">
+            <h3>Курсы по изготовлению биоорганических удобрений</h3>
+            <p>Производство биопрепаратов и органических удобрений.</p>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                    allowfullscreen></iframe>
+        </div>
+
+        <div class="course-card">
+            <h3>Курсы по технологии выращивания овощей и фруктов</h3>
+            <p>Органические методы выращивания и защиты растений.</p>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                    allowfullscreen></iframe>
+        </div>
+
+        <div class="course-card">
+            <h3>Курсы по другим направлениям</h3>
+            <p>Маркетинг, экспорт, стандарты органик, сертификация.</p>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                    allowfullscreen></iframe>
+        </div>
+
+    </div>
+
+    <!-- Регистрация -->
+    <section class="registration-section">
+        <h2>Регистрация на курс</h2>
+
+        <form id="courseForm">
+            <input type="text" placeholder="ФИО" required>
+            <input type="tel" placeholder="Телефон" required>
+            <input type="email" placeholder="Email" required>
+
+            <select required>
+                <option value="">Выберите курс</option>
+                <option>Обработка овощей и фруктов</option>
+                <option>Переработка овощей и фруктов</option>
+                <option>Биоорганические удобрения</option>
+                <option>Технология выращивания</option>
+                <option>Другие направления</option>
+            </select>
+
+            <button type="submit" class="btn">Зарегистрироваться</button>
+        </form>
+
+        <p id="successMessage" class="success-message"></p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Ассоциация производителей органической продукции</p>
+</footer>
+
+<script src="education.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ассоциация производителей органической продукции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="top-header">
+
+        <!-- ЛОГО -->
+        <div class="logo">
+            <!-- Положи фото в папку assets -->
+            <img src="C:\soz-site\photo.jpg.jpg" alt="Логотип">
+
+            <div>
+                <h2 id="title">Ассоциация производителей органической продукции</h2>
+                <p id="slogan">
+                    Органика Кыргызстана — чистая продукция для здорового будущего
+                </p>
+            </div>
+        </div>
+
+        <!-- ЯЗЫКИ -->
+        <div class="languages">
+            <button onclick="setLanguage('kg')">KG</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+
+            <a href="register.html" class="register-btn">Регистрация</a>
+        </div>
+
+    </div>
+
+    <!-- МЕНЮ -->
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+<li><a href="about.html">О нас</a></li>
+<li><a href="producers.html">Производители</a></li>
+<li><a href="products.html">Продукция</a></li>
+<li><a href="certification.html">Сертификация</a></li>
+<li><a href="education.html">Обучение</a></li>
+<li><a href="knowledge.html">База знаний</a></li>
+<li><a href="partners.html">Партнеры</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+
+        </ul>
+    </nav>
+
+</header>
+
+<main class="contacts-page">
+
+    <h2 class="page-title">Контакты</h2>
+
+    <div class="contacts-container">
+
+        <!-- Левая часть -->
+        <div class="contacts-info">
+
+            <h3>Офис Ассоциации</h3>
+
+            <p><strong>Адрес:</strong><br>
+            Кыргызстан, г. Бишкек,<br>
+            ул. Горького 27/1, 104</p>
+
+            <p><strong>Телефон:</strong><br>
+            <a href="tel:+996559511559">(+996) 559-511-559</a></p>
+
+            <p><strong>E-mail:</strong><br>
+            <a href="mailto:info@organic.kg">info@organic.kg</a></p>
+
+            <p><strong>График работы:</strong><br>
+            Пн–Пт: 09:00 – 18:00<br>
+            Сб–Вс: выходной</p>
+
+            <p><strong>Руководитель:</strong><br>
+            Исполнительный директор Ассоциации</p>
+
+            <div class="social-links">
+                <h4>Мы в соцсетях:</h4>
+                <a href="#">Instagram</a> |
+                <a href="https://facebook.com/" target="_blank">Facebook</a> |
+                <a href="#">Telegram</a>
+            </div>
+
+        </div>
+
+        <!-- Правая часть -->
+        <div class="contacts-map">
+            <iframe
+                src="https://www.google.com/maps?q=Gorkogo+27/1+Bishkek&output=embed"
+                width="100%"
+                height="350"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+
+    <!-- Форма обратной связи -->
+    <section class="contact-form-section">
+        <h3>Форма обратной связи</h3>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Ваш email" required>
+            <input type="tel" placeholder="Ваш телефон">
+            <textarea placeholder="Ваше сообщение" required></textarea>
+
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+
+        <p id="formMessage" class="success-message"></p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Ассоциация производителей органической продукции</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("formMessage").innerText =
+        "Спасибо! Ваше сообщение отправлено.";
+    this.reset();
+});
+</script>
+
+</body>
+</html>

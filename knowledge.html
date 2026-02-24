@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ассоциация производителей органической продукции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="top-header">
+
+        <!-- ЛОГО -->
+        <div class="logo">
+            <!-- Положи фото в папку assets -->
+            <img src="C:\soz-site\photo.jpg.jpg" alt="Логотип">
+
+            <div>
+                <h2 id="title">Ассоциация производителей органической продукции</h2>
+                <p id="slogan">
+                    Органика Кыргызстана — чистая продукция для здорового будущего
+                </p>
+            </div>
+        </div>
+
+        <!-- ЯЗЫКИ -->
+        <div class="languages">
+            <button onclick="setLanguage('kg')">KG</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+
+            <a href="register.html" class="register-btn">Регистрация</a>
+        </div>
+
+    </div>
+
+    <!-- МЕНЮ -->
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+<li><a href="about.html">О нас</a></li>
+<li><a href="producers.html">Производители</a></li>
+<li><a href="products.html">Продукция</a></li>
+<li><a href="certification.html">Сертификация</a></li>
+<li><a href="education.html">Обучение</a></li>
+<li><a href="knowledge.html">База знаний</a></li>
+<li><a href="partners.html">Партнеры</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+
+        </ul>
+    </nav>
+
+</header>
+
+<main class="knowledge-page">
+
+    <h2 class="page-title">База знаний</h2>
+
+    <!-- Поиск -->
+    <div class="search-box">
+        <input type="text" placeholder="Поиск по базе знаний...">
+    </div>
+
+    <!-- Категории -->
+    <div class="knowledge-grid">
+
+        <div class="knowledge-card">
+            <h3>Результаты исследований</h3>
+            <p>Аналитические отчёты, исследования почв и органического производства.</p>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Селекция</h3>
+            <p>Методы селекции и улучшения сортов.</p>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Питание растений</h3>
+            <p>Органические удобрения и схемы подкормки.</p>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Защита растений</h3>
+            <p>Биологическая защита и натуральные препараты.</p>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Техника</h3>
+            <p>Оборудование для органического хозяйства.</p>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Библиотека</h3>
+            <ul>
+                <li>Методические пособия</li>
+                <li>Практическое руководство</li>
+                <li>Книги</li>
+                <li>Электронные книги (PDF)</li>
+            </ul>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Нормативные документы</h3>
+            <p>Законы и стандарты в сфере органического производства.</p>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Видео-материалы</h3>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                    allowfullscreen></iframe>
+        </div>
+
+    </div>
+
+    <!-- Добавить материал -->
+    <section class="add-material-section">
+        <h2>Добавить материал</h2>
+
+        <form id="materialForm">
+            <input type="text" placeholder="Название материала" required>
+            <textarea placeholder="Описание" required></textarea>
+            <input type="url" placeholder="Ссылка на файл (Google Drive / PDF)">
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+
+        <p id="materialSuccess" class="success-message"></p>
+    </section>
+
+    <!-- Получить доступ -->
+    <section class="access-section">
+        <h2>Получить доступ к расширенной базе знаний</h2>
+        <p>Доступ к полным материалам предоставляется зарегистрированным членам Ассоциации.</p>
+
+        <button class="btn" onclick="getAccess()">ПОЛУЧИТЬ ДОСТУП</button>
+
+        <p id="accessMessage" class="success-message"></p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Ассоциация производителей органической продукции</p>
+</footer>
+
+<script src="knowledge.js"></script>
+
+</body>
+</html>

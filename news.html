@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ассоциация производителей органической продукции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="top-header">
+
+        <!-- ЛОГО -->
+        <div class="logo">
+            <!-- Положи фото в папку assets -->
+            <img src="C:\soz-site\photo.jpg.jpg" alt="Логотип">
+
+            <div>
+                <h2 id="title">Ассоциация производителей органической продукции</h2>
+                <p id="slogan">
+                    Органика Кыргызстана — чистая продукция для здорового будущего
+                </p>
+            </div>
+        </div>
+
+        <!-- ЯЗЫКИ -->
+        <div class="languages">
+            <button onclick="setLanguage('kg')">KG</button>
+            <button onclick="setLanguage('ru')">RU</button>
+            <button onclick="setLanguage('en')">EN</button>
+
+            <a href="register.html" class="register-btn">Регистрация</a>
+        </div>
+
+    </div>
+
+    <!-- МЕНЮ -->
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+<li><a href="about.html">О нас</a></li>
+<li><a href="producers.html">Производители</a></li>
+<li><a href="products.html">Продукция</a></li>
+<li><a href="certification.html">Сертификация</a></li>
+<li><a href="education.html">Обучение</a></li>
+<li><a href="knowledge.html">База знаний</a></li>
+<li><a href="partners.html">Партнеры</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+
+        </ul>
+    </nav>
+
+</header>
+
+<main class="news-page">
+
+    <h2 class="page-title">Новости и мероприятия</h2>
+
+    <!-- Форма добавления -->
+    <section class="news-form-section">
+        <h3>Добавить новость</h3>
+
+        <form id="newsForm">
+            <input type="text" id="newsTitle" placeholder="Заголовок" required>
+
+            <select id="newsCategory" required>
+                <option value="">Выберите категорию</option>
+                <option>Выставки</option>
+                <option>Тренинги</option>
+                <option>Ярмарки</option>
+                <option>B2B (Бизнес бизнесу)</option>
+                <option>B2C (Бизнес потребителю)</option>
+            </select>
+
+            <textarea id="newsContent" placeholder="Описание новости" required></textarea>
+
+            <button type="submit" class="btn">Опубликовать</button>
+        </form>
+    </section>
+
+    <!-- Список новостей -->
+    <section>
+        <div id="newsContainer" class="news-grid"></div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Ассоциация производителей органической продукции</p>
+</footer>
+
+<script src="news.js"></script>
+
+</body>
+</html>
